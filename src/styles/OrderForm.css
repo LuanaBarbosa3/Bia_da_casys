@@ -1,0 +1,115 @@
+.order-section {
+  width: 100%;
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+
+.order-container {
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  border-radius: 24px;
+}
+
+.order-container h3 {
+  font-size: 1.5rem;
+  color: var(--color-secondary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.order-subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.9rem;
+  color: var(--color-text-dark);
+}
+
+.input-hint {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 0.2rem;
+}
+
+.order-form input,
+.order-form select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.order-form input:focus,
+.order-form select:focus {
+  outline: none;
+  border-color: var(--color-secondary);
+  box-shadow: 0 0 0 3px rgba(255, 105, 180, 0.2);
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper::after {
+  content: '▼';
+  font-size: 0.8rem;
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-secondary);
+  pointer-events: none;
+}
+
+.order-form select {
+  appearance: none;
+  cursor: pointer;
+}
+
+.submit-button {
+  margin-top: 1rem;
+  background-color: var(--color-secondary);
+  color: white;
+  font-family: var(--font-main);
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 14px rgba(255, 105, 180, 0.4);
+}
+
+.submit-button:hover {
+  background-color: #e65a9d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 105, 180, 0.5);
+}
+
+.submit-button:active {
+  transform: translateY(0);
+}

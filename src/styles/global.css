@@ -1,0 +1,45 @@
+:root {
+  --color-primary: #FFB6C1; /* Rosa Bebê */
+  --color-secondary: #FF69B4; /* Rosa Choque */
+  --color-accent: #FFD700; /* Amarelo Girassol */
+  --color-background: #FAFAFA; /* Branco Neve */
+  --color-text-dark: #333333;
+  --color-text-light: #FFFFFF;
+  --font-main: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-background);
+  color: var(--color-text-dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 80px; /* Space for the floating button */
+}
+
+/* Glassmorphism utils */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px 0 rgba(255, 105, 180, 0.1);
+}
